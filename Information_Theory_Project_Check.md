@@ -13,7 +13,7 @@ The preinstalled Python package of `python36ml` is limited:
 | h5py                      | 2.9.0   |
 | Keras                     | 2.2.4   |
 | Keras-Applications        | 1.0.6   |
-| Keras-Preprocessing 1.0.5 |         |
+| Keras-Preprocessing       | 1.0.5   |
 | Markdown                  | 3.0.1   |
 | numpy                     | 1.15.4  |
 | pandas                    | 0.23.4  |
