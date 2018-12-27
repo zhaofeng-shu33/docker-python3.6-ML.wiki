@@ -34,3 +34,10 @@ The preinstalled Python package of `python36ml` is limited:
 | torchvision               | 0.2.1   |
 | Werkzeug                  | 0.14.1  |
 | wheel                     | 0.32.2  |
+
+If you use any third party packages not listed above, you should install them on the fly.
+```Python
+import os
+os.system('pip install cvxpy')
+import cvxpy
+```
