@@ -1,6 +1,7 @@
 This project has a front-end interface.
-
+# Python
 The principal of the docker is for preventing the untrusted user code reading real machine information.
+The version of the `Python` interpreter is 3.6.7.
 The preinstalled Python package of `python36ml` is limited:
 
 
@@ -41,3 +42,13 @@ import os
 os.system('pip install cvxpy')
 import cvxpy
 ```
+
+# Management
+Each team is allocated with a secret access key with 10 characters. Using this secret key, the user can upload the codes, start the sandbox to run the codes, stop the running sandbox or inspect the status of the sandbox.
+
+To be more specific:
+* To start running your code, visit [root-url]/mnist/manager.php?key=[access_key]&command=start&date=[date]&sn=[sn].
+   The date should have the format of 8 numbers, between 20181201 and 20181230. `sn` is shorthand of submission number
+   and should be within [0,50].
+* check the status of the program by visiting [root-url]/mnist/manager.php?key=[access_key]&command=status.
+* stop your running program by visiting [root-url]/mnist/manager.php?key=[access_key]&command=stop.
