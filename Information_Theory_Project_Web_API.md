@@ -18,14 +18,14 @@ The upload has some limitations:
 2. the nomenclature of uploaded file name is quite strict: [access_key]\_[date]\_[submission_number].zip;
 3. you cannot upload the file with exactly the same name.
 
-For uploading, post to `/upload.php` with files with field name "file". To accelerate the testing process, when uploading is successully, the docker is started automatically for the specified access_key.
+For uploading, **Post** to `/upload.php` with files with field name "file". To accelerate the testing process, when uploading is successully, the docker is started automatically for the specified access_key.
 
 ## View
-Get method to `/manager.php` with query string `command=view&&key=[access_key]`(required) and `date=[date]`(optional, if not provided, all dates are listed).
+**Get** method to `/manager.php` with query string `command=view&&key=[access_key]`(required) and `date=[date]`(optional, if not provided, all dates are listed).
 The returned results are json string, not html page.  It is an array with each element consisting of zip file name, its size and its submitted time.
 
 ## Delete
-Get method to `/manager.php` with query string `command=delete&key=[access_key]&date=[date]&sn=[sn]`. The parameters meaning can be found from above.
+**Get** method to `/manager.php` with query string `command=delete&key=[access_key]&date=[date]&sn=[sn]`. The parameters meaning can be found from above.
 
 ## Download
-Normally, the user can not visit the zip files directly by visiting the url. By the file can be downloaded by use the Web API. Get method to `/manager.php` with query string `command=download&key=[access_key]&date=[date]&sn=[sn]`.
+Normally, the user can not visit the zip files directly by visiting the url. But the file can be downloaded by using the Web API. **Get** method to `/manager.php` with query string `command=download&key=[access_key]&date=[date]&sn=[sn]`.
