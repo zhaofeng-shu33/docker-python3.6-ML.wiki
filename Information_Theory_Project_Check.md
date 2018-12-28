@@ -43,24 +43,3 @@ os.system('pip install cvxpy')
 import cvxpy
 ```
 For Web API, see [[Information_Theory_Project_Web_API|Information_Theory_Project_Web_API]] for detail.
-# Docker Management
-Each team is allocated with a secret access key with 10 characters. 
-Each team can be allocated with one and only one sandbox. And the sandbox can not run more than 2 hours. Otherwise, the sandbox will be killed by the server.
-Using this secret key, the user can upload the codes, start the sandbox to run the codes, stop the running sandbox or inspect the status of the sandbox.
-
-To be more specific:
-* To start running your code, visit [root-url]/manager.php?key=[access_key]&command=start&date=[date]&sn=[sn].
-   The date should have the format of 8 numbers, between 20181201 and 20181230. `sn` is shorthand of submission number
-   and should be within [0,50].
-* check the status of the program by visiting [root-url]/manager.php?key=[access_key]&command=status.
-* stop your running program by visiting [root-url]/manager.php?key=[access_key]&command=stop.
-
-# File Management
-Since zip files are uploaded by the user. The user has the privilege to view, delete and upload new zip files to the server. 
-## Upload 
-The upload has some limitations:
-1. only zip files are allowed;
-2. the nomenclature of uploaded file name is quite strict: [access_key]\_[date]\_[submission_number].zip;
-3. you cannot upload the file with exactly the same name.
-
-For uploading, post to `/upload.php` with files with field name "file". To accelerate the testing process, when uploading is successully, the docker is started automatically for the specified access_key.
