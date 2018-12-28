@@ -42,7 +42,7 @@ import os
 os.system('pip install cvxpy')
 import cvxpy
 ```
-For Web API, see [Information_Theory_Project_Web_API](../Information_Theory_Project_Web_API) for detail.
+For Web API, see [[Information_Theory_Project_Web_API|Information_Theory_Project_Web_API]] for detail.
 # Docker Management
 Each team is allocated with a secret access key with 10 characters. 
 Each team can be allocated with one and only one sandbox. And the sandbox can not run more than 2 hours. Otherwise, the sandbox will be killed by the server.
