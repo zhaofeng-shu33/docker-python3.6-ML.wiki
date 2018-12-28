@@ -19,3 +19,7 @@ The upload has some limitations:
 3. you cannot upload the file with exactly the same name.
 
 For uploading, post to `/upload.php` with files with field name "file". To accelerate the testing process, when uploading is successully, the docker is started automatically for the specified access_key.
+
+## View
+Get method to `/manage.php` with query string `key=[access_key]`(required) and `date=[date]`(optional, if not provided, all dates are listed).
+The returned html page is a table listing all the submitted zip file name, its size and its submitted time.
