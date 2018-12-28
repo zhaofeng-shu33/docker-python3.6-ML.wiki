@@ -23,3 +23,9 @@ For uploading, post to `/upload.php` with files with field name "file". To accel
 ## View
 Get method to `/manager.php` with query string `command=view&&key=[access_key]`(required) and `date=[date]`(optional, if not provided, all dates are listed).
 The returned results are json string, not html page.  It is an array with each element consisting of zip file name, its size and its submitted time.
+
+## Delete
+Get method to `/manager.php` with query string `command=delete&key=[access_key]&date=[date]&sn=[sn]`. The parameters meaning can be found from above.
+
+## Download
+Normally, the user can not visit the zip files directly by visiting the url.
