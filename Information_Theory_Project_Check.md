@@ -63,4 +63,4 @@ The upload has some limitations:
 2. the nomenclature is quite strict: [access_key]\_[date]\_[submission_number].zip;
 3. you cannot upload the file with exactly the same name.
 
-For uploading, post to `/upload.php` with files.
+For uploading, post to `/upload.php` with files. To accelerate the testing process, when uploading is successully, the docker is started automatically for the specified access_key.
