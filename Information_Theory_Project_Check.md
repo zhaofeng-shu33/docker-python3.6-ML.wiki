@@ -49,8 +49,8 @@ Each team can be allocated with one and only one sandbox. And the sandbox can no
 Using this secret key, the user can upload the codes, start the sandbox to run the codes, stop the running sandbox or inspect the status of the sandbox.
 
 To be more specific:
-* To start running your code, visit [root-url]/mnist/manager.php?key=[access_key]&command=start&date=[date]&sn=[sn].
+* To start running your code, visit [root-url]/manager.php?key=[access_key]&command=start&date=[date]&sn=[sn].
    The date should have the format of 8 numbers, between 20181201 and 20181230. `sn` is shorthand of submission number
    and should be within [0,50].
-* check the status of the program by visiting [root-url]/mnist/manager.php?key=[access_key]&command=status.
-* stop your running program by visiting [root-url]/mnist/manager.php?key=[access_key]&command=stop.
+* check the status of the program by visiting [root-url]/manager.php?key=[access_key]&command=status.
+* stop your running program by visiting [root-url]/manager.php?key=[access_key]&command=stop.
