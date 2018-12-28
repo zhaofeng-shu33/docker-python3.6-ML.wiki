@@ -22,4 +22,4 @@ For uploading, post to `/upload.php` with files with field name "file". To accel
 
 ## View
 Get method to `/manage.php` with query string `key=[access_key]`(required) and `date=[date]`(optional, if not provided, all dates are listed).
-The returned html page is a table listing all the submitted zip file name, its size and its submitted time.
+The returned results are json string, not html page.  It is an array with each element consisting of zip file name, its size and its submitted time.
