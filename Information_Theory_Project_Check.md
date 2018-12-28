@@ -60,7 +60,7 @@ Since zip files are uploaded by the user. The user has the privilege to view, de
 ## Upload 
 The upload has some limitations:
 1. only zip files are allowed;
-2. the nomenclature is quite strict: [access_key]\_[date]\_[submission_number].zip;
+2. the nomenclature of uploaded file name is quite strict: [access_key]\_[date]\_[submission_number].zip;
 3. you cannot upload the file with exactly the same name.
 
-For uploading, post to `/upload.php` with files. To accelerate the testing process, when uploading is successully, the docker is started automatically for the specified access_key.
+For uploading, post to `/upload.php` with files with field name "file". To accelerate the testing process, when uploading is successully, the docker is started automatically for the specified access_key.
