@@ -44,7 +44,9 @@ import cvxpy
 ```
 
 # Management
-Each team is allocated with a secret access key with 10 characters. Using this secret key, the user can upload the codes, start the sandbox to run the codes, stop the running sandbox or inspect the status of the sandbox.
+Each team is allocated with a secret access key with 10 characters. 
+Each team can be allocated with one and only one sandbox. And the sandbox can not run more than 2 hours. Otherwise, the sandbox will be killed by the server.
+Using this secret key, the user can upload the codes, start the sandbox to run the codes, stop the running sandbox or inspect the status of the sandbox.
 
 To be more specific:
 * To start running your code, visit [root-url]/mnist/manager.php?key=[access_key]&command=start&date=[date]&sn=[sn].
