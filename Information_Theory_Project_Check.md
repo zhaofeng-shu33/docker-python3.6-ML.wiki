@@ -43,7 +43,7 @@ os.system('pip install cvxpy')
 import cvxpy
 ```
 
-# Management
+# Docker Management
 Each team is allocated with a secret access key with 10 characters. 
 Each team can be allocated with one and only one sandbox. And the sandbox can not run more than 2 hours. Otherwise, the sandbox will be killed by the server.
 Using this secret key, the user can upload the codes, start the sandbox to run the codes, stop the running sandbox or inspect the status of the sandbox.
@@ -54,3 +54,13 @@ To be more specific:
    and should be within [0,50].
 * check the status of the program by visiting [root-url]/manager.php?key=[access_key]&command=status.
 * stop your running program by visiting [root-url]/manager.php?key=[access_key]&command=stop.
+
+# File Management
+Since zip files are uploaded by the user. The user has the privilege to view, delete and upload new zip files to the server. 
+## Upload 
+The upload has some limitations:
+1. only zip files are allowed;
+2. the nomenclature is quite strict: [access_key]_[date]_[submission_number].zip;
+3. you cannot upload the file with exactly the same name.
+
+For uploading, post to `/upload.php` with files.
