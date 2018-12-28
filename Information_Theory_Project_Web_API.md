@@ -28,4 +28,4 @@ The returned results are json string, not html page.  It is an array with each e
 Get method to `/manager.php` with query string `command=delete&key=[access_key]&date=[date]&sn=[sn]`. The parameters meaning can be found from above.
 
 ## Download
-Normally, the user can not visit the zip files directly by visiting the url.
+Normally, the user can not visit the zip files directly by visiting the url. By the file can be downloaded by use the Web API. Get method to `/manager.php` with query string command=download&key=[access_key]&date=[date]&sn=[sn]`.
