@@ -11,7 +11,7 @@ To be more specific:
 * stop your running program by visiting [root-url]/manager.php?key=[access_key]&command=stop.
 
 # File Management
-Since zip files are uploaded by the user. The user has the privilege to view, delete and upload new zip files to the server. 
+Since zip files are uploaded by the user. The user has the privilege to view, delete and upload new zip files to the server. Also, the user can access the log files, which is the print output of docker Python.
 ## Upload 
 The upload has some limitations:
 1. only zip files are allowed;
@@ -29,3 +29,7 @@ The returned results are json string, not html page.  It is an array with each e
 
 ## Download
 Normally, the user can not visit the zip files directly by visiting the url. But the file can be downloaded by using the Web API. **Get** method to `/manager.php` with query string `command=download&key=[access_key]&date=[date]&sn=[sn]`.
+
+## Log
+The user can access the log directly by visiting `/log/[log_file_name]`. The nomenclature of the log file name is 
+[access_key]\_[date]\_[submission_number].txt.
