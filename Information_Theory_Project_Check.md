@@ -43,3 +43,4 @@ os.system('pip install cvxpy')
 import cvxpy
 ```
 For Web API, see [[Information_Theory_Project_Web_API|Information_Theory_Project_Web_API]] for detail.
+For the description of the web frontend and backend by hlwang, see [A-simple-OJ--Online-Judge-system](https://github.com/kongyanye/A-simple-OJ--Online-Judge--system/tree/feima) for detail.
